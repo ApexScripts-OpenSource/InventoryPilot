@@ -24,9 +24,25 @@ public class InventoryTableUI extends JFrame {
         initMenuBar();
         initSearchBar();
         initTable();
+        initBottomBar();
         loadData();
 
         setVisible(true);
+    }
+
+    private void initBottomBar() {
+
+        JPanel bottomPanel = new JPanel(
+                new FlowLayout(FlowLayout.LEFT)
+        );
+
+        JButton addButton = new JButton("Add Item");
+
+        addButton.addActionListener(e -> addEmptyRow());
+
+        bottomPanel.add(addButton);
+
+        add(bottomPanel, BorderLayout.SOUTH);
     }
 
     private void initMenuBar() {

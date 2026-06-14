@@ -9,3 +9,8 @@ public class Main {
         new InventoryTableUI();   // launch UI
     }
 }
+
+/*
+TODO:
+* Add ability to delete entire table
+ */
